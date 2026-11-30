@@ -1,0 +1,41 @@
+sample_id	tumour_type	tmb_per_mb
+SYN-0001	colorectal	4.93
+SYN-0002	colorectal	29.66
+SYN-0003	colorectal	27.56
+SYN-0004	colorectal	39.52
+SYN-0005	colorectal	11.75
+SYN-0006	colorectal	11.11
+SYN-0007	colorectal	30.96
+SYN-0008	colorectal	27.83
+SYN-0009	gastric	13.07
+SYN-0010	gastric	28.9
+SYN-0011	gastric	16.96
+SYN-0012	gastric	32.77
+SYN-0013	gastric	5.41
+SYN-0014	gastric	9.77
+SYN-0015	gastric	37.91
+SYN-0016	gastric	15.36
+SYN-0017	lung adenocarcinoma	11.31
+SYN-0018	lung adenocarcinoma	33.88
+SYN-0019	lung adenocarcinoma	26.71
+SYN-0020	lung adenocarcinoma	6.71
+SYN-0021	lung adenocarcinoma	23.38
+SYN-0022	lung adenocarcinoma	28.06
+SYN-0023	lung adenocarcinoma	7.35
+SYN-0024	lung adenocarcinoma	27.55
+SYN-0025	melanoma	5.61
+SYN-0026	melanoma	14.49
+SYN-0027	melanoma	3.95
+SYN-0028	melanoma	8.98
+SYN-0029	melanoma	41.09
+SYN-0030	melanoma	17.25
+SYN-0031	melanoma	41.6
+SYN-0032	melanoma	18.7
+SYN-0033	multiple myeloma	25.71
+SYN-0034	multiple myeloma	36.71
+SYN-0035	multiple myeloma	29.01
+SYN-0036	multiple myeloma	5.13
+SYN-0037	multiple myeloma	24.95
+SYN-0038	multiple myeloma	26.8
+SYN-0039	multiple myeloma	8.02
+SYN-0040	multiple myeloma	4.43

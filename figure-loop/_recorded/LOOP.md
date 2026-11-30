@@ -1,0 +1,2 @@
+- 12:19:03 attempt 1: blocked by the reviewer check — Panel B's y axis carries neither an axis title nor category tick labels, so the five bars are identifiable only by colour through the shared legend; give it a title (e.g. 'Tumour type') and category labels as in panel A.
+- 12:20:31 attempt 2: reviewer passed the figure — stop allowed

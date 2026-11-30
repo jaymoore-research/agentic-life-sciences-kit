@@ -1,0 +1,30 @@
+name: Validate skills and agents
+
+# Runs scripts/validate_kit.py against every skill and agent on each pull request. See
+# CONTRIBUTING.md for what the checks mean and how to run this same script locally before
+# pushing, so nothing here should be a surprise at review time.
+
+on:
+  pull_request:
+    paths:
+      - "skills/**"
+      - "agents/**"
+      - "scripts/validate_kit.py"
+  push:
+    branches: [main]
+    paths:
+      - "skills/**"
+      - "agents/**"
+      - "scripts/validate_kit.py"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+
+      - name: Validate skills and agents
+        run: uv run scripts/validate_kit.py

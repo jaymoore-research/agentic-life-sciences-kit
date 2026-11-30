@@ -1,0 +1,41 @@
+sample_id	tumour_type	panel_version	variants_pass	tmb_per_mb	purity	mean_depth
+SYN-0001	colorectal	SYN-panel-v2 (1.94 Mb coding footprint)	122	20.92	0.51	229
+SYN-0002	multiple myeloma	SYN-panel-v2 (1.94 Mb coding footprint)	58	18.28	0.31	776
+SYN-0003	gastric	SYN-panel-v2 (1.94 Mb coding footprint)	54	20.12	0.39	268
+SYN-0004	melanoma	SYN-panel-v2 (1.94 Mb coding footprint)	151	9.9	0.41	744
+SYN-0005	lung adenocarcinoma	SYN-panel-v2 (1.94 Mb coding footprint)	148	2.43	0.62	408
+SYN-0006	colorectal	SYN-panel-v2 (1.94 Mb coding footprint)	201	14.25	0.87	770
+SYN-0007	multiple myeloma	SYN-panel-v2 (1.94 Mb coding footprint)	189	9.45	0.88	227
+SYN-0008	gastric	SYN-panel-v2 (1.94 Mb coding footprint)	182	19.06	0.44	327
+SYN-0009	melanoma	SYN-panel-v2 (1.94 Mb coding footprint)	178	3.65	0.45	878
+SYN-0010	lung adenocarcinoma	SYN-panel-v2 (1.94 Mb coding footprint)	86	3.34	0.62	372
+SYN-0011	colorectal	SYN-panel-v2 (1.94 Mb coding footprint)	135	3.23	0.71	757
+SYN-0012	multiple myeloma	SYN-panel-v2 (1.94 Mb coding footprint)	55	14.08	0.57	724
+SYN-0013	gastric	SYN-panel-v2 (1.94 Mb coding footprint)	149	17.37	0.55	644
+SYN-0014	melanoma	SYN-panel-v2 (1.94 Mb coding footprint)	132	7.44	0.77	895
+SYN-0015	lung adenocarcinoma	SYN-panel-v2 (1.94 Mb coding footprint)	239	6.28	0.62	717
+SYN-0016	colorectal	SYN-panel-v2 (1.94 Mb coding footprint)	166	19.4	0.72	474
+SYN-0017	multiple myeloma	SYN-panel-v2 (1.94 Mb coding footprint)	195	21.59	0.33	608
+SYN-0018	gastric	SYN-panel-v2 (1.94 Mb coding footprint)	82	16.95	0.35	680
+SYN-0019	melanoma	SYN-panel-v2 (1.94 Mb coding footprint)	147	2.02	0.68	751
+SYN-0020	lung adenocarcinoma	SYN-panel-v2 (1.94 Mb coding footprint)	186	17.61	0.78	528
+SYN-0021	colorectal	SYN-panel-v2 (1.94 Mb coding footprint)	217	8.48	0.57	647
+SYN-0022	multiple myeloma	SYN-panel-v2 (1.94 Mb coding footprint)	57	18.67	0.86	665
+SYN-0023	gastric	SYN-panel-v2 (1.94 Mb coding footprint)	218	15.01	0.29	898
+SYN-0024	melanoma	SYN-panel-v2 (1.94 Mb coding footprint)	119	14.66	0.9	636
+SYN-0025	lung adenocarcinoma	SYN-panel-v2 (1.94 Mb coding footprint)	112	16.11	0.83	535
+SYN-0026	colorectal	SYN-panel-v2 (1.94 Mb coding footprint)	45	20.77	0.48	805
+SYN-0027	multiple myeloma	SYN-panel-v2 (1.94 Mb coding footprint)	69	11.47	0.39	474
+SYN-0028	gastric	SYN-panel-v2 (1.94 Mb coding footprint)	73	16.56	0.51	688
+SYN-0029	melanoma	SYN-panel-v2 (1.94 Mb coding footprint)	60	4.66	0.51	464
+SYN-0030	lung adenocarcinoma	SYN-panel-v2 (1.94 Mb coding footprint)	75	18.24	0.81	465
+SYN-0031	colorectal	SYN-panel-v2 (1.94 Mb coding footprint)	220	9.84	0.48	569
+SYN-0032	multiple myeloma	SYN-panel-v2 (1.94 Mb coding footprint)	99	4.34	0.36	417
+SYN-0033	gastric	SYN-panel-v2 (1.94 Mb coding footprint)	208	6.05	0.57	783
+SYN-0034	melanoma	SYN-panel-v2 (1.94 Mb coding footprint)	86	6.67	0.25	609
+SYN-0035	lung adenocarcinoma	SYN-panel-v2 (1.94 Mb coding footprint)	176	8.88	0.62	308
+SYN-0036	colorectal	SYN-panel-v2 (1.94 Mb coding footprint)	216	19.07	0.87	850
+SYN-0037	multiple myeloma	SYN-panel-v2 (1.94 Mb coding footprint)	213	16.59	0.55	876
+SYN-0038	gastric	SYN-panel-v2 (1.94 Mb coding footprint)	244	12.83	0.51	583
+SYN-0039	melanoma	SYN-panel-v2 (1.94 Mb coding footprint)	66	11.22	0.51	375
+SYN-0040	lung adenocarcinoma	SYN-panel-v2 (1.94 Mb coding footprint)	57	21.68	0.54	292

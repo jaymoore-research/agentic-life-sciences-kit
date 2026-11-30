@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.claude/
+
+# Except the demo's own, which is the demo: the Stop hook, the criteria it judges against and the
+# four lines of settings that wire them together.
+!figure-loop/.claude/
