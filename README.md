@@ -11,8 +11,7 @@ examples/     six worked runs of those workflows, with the real inputs and the r
 figure-loop/  a runnable loop: a Stop hook that will not let an agent finish until a reviewer
               has opened the rendered figure and passed it
 mcp-server/   a read-only MCP server skeleton with the controls a regulated company needs
-mcp-remote/   the same server on a URL, so a room can point their own agents at one endpoint
-data/         small synthetic inputs the two servers use
+data/         small synthetic inputs the server and the examples use
 templates/    the starting files for a new skill or a new agent
 ```
 
