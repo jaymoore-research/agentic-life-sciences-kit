@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./patient_records/**)",
+      "Edit(./patient_records/**)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "autoAllowBashIfSandboxed": true,
+    "allowUnsandboxedCommands": false,
+    "filesystem": {
+      "denyRead": ["./patient_records"]
+    }
+  }
+}
